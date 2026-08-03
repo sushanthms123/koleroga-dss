@@ -1,6 +1,6 @@
-# 🌿 Koleroga Disease Decision Support System (DSS)
+Koleroga Disease Decision Support System (DSS)
 
-## 📌 Project Overview
+ Project Overview
 
 Koleroga (fruit rot) is a major disease affecting **arecanut plantations**, especially in coastal regions like Dakshina Kannada. Farmers often rely on preventive spraying without precise risk assessment.
 
@@ -11,15 +11,15 @@ This project develops a **Decision Support System (DSS)** that helps farmers:
 * Suggest timely interventions
 
 
-## 🎯 Objectives
+Objectives
 
 * To predict Koleroga risk based on **weather parameters**
 * To detect disease using **image-based analysis**
 * To provide a **data-driven advisory system** for farmers
 
-## 🧠 Technologies & Algorithms Used
+Technologies & Algorithms Used
 
-### 1. Weather-Based Prediction
+1. Weather-Based Prediction
 
 * Algorithm: **Random Forest Classifier**
 * Inputs:
@@ -30,15 +30,15 @@ This project develops a **Decision Support System (DSS)** that helps farmers:
 * Output:
 
   * Disease Risk Level (Low / Moderate / High)
-
-### 2. Image-Based Detection
+    
+2. Image-Based Detection
 
 * Model: **CNN (MobileNetV2)**
 * Purpose:
 
   * Classify infected vs healthy arecanut samples
 
-### 3. Hybrid Approach
+ 3. Hybrid Approach
 
 * Combines:
 
@@ -46,7 +46,7 @@ This project develops a **Decision Support System (DSS)** that helps farmers:
   * Image detection (confirmation)
 * Provides **better accuracy and decision support**
 
-## 📊 Dataset Description
+ Dataset Description
 
 * Weather data:
 
@@ -60,7 +60,7 @@ This project develops a **Decision Support System (DSS)** that helps farmers:
   * Diseased arecanut images
   * Healthy samples
 
-## ⚙️ Project Structure
+ Project Structure
 
 ```
 koleroga-dss/
@@ -79,34 +79,34 @@ koleroga-dss/
 │── README.md
 ```
 
-## 🚀 How to Run the Project
+ How to Run the Project
 
-### 1. Install Dependencies
+ 1. Install Dependencies
 
 ```bash
 pip install pandas numpy scikit-learn tensorflow pillow
 ```
 
-### 2. Run Weather Model
+ 2. Run Weather Model
 
 ```bash
 python weather_model.py
 ```
 
-### 3. Run CNN Model
+ 3. Run CNN Model
 
 ```bash
 python cnn_model.py
 ```
 
-### 4. Run Combined DSS
+ 4. Run Combined DSS
 
 ```bash
 python main.py
 ```
 
 
-## 📈 Output
+ Output
 
 * Risk Prediction:
 
@@ -118,7 +118,7 @@ python main.py
 
   * Suggested action timing for farmers
 
-## 🌱 Practical Significance
+ Practical Significance
 
 * Helps farmers **avoid unnecessary spraying**
 * Supports **precision agriculture**
@@ -126,14 +126,14 @@ python main.py
 * Reduces **economic loss**
 
 
-## ⚠️ Limitations
+ Limitations
 
 * Requires quality historical data
 * Model accuracy depends on dataset size
 * Field validation required for large-scale use
 
 
-## 🔮 Future Scope
+ Future Scope
 
 * Mobile application integration
 * Real-time weather API integration
@@ -141,20 +141,13 @@ python main.py
 * Integration with FPO platforms
 
 
-## 👨‍🌾 Author
+ Author
 
   Sushanth M S
   AMB2274
   BSc Agriculture (Final Year)
 Interested in Agribusiness, AI in Agriculture, and Rural Development
 
-## 📌 Note
+ Note
 
 This project is developed for academic and research purposes to support farmers using technology-driven solutions.
-
----
-
-## ⭐ If you like this project
-
-Give it a ⭐ on GitHub and share it with others!
-
